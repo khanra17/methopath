@@ -1,0 +1,17 @@
+# made by Unreal and Visual Studio
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/Build/*/FileOpenOrder/
+/Build/Android/src/
+/.vs/
+*.sln
+*.slnx
+
+# finished games: too large for git
+/Builds/
+
+# Python
+/Tools/.venv/
+__pycache__/
