@@ -1,6 +1,6 @@
-# My Village in Unreal
+# Methopath
 
-My village turned into a game. Walk through the Jirat temple and the lanes of Barail, rebuilt in Unreal Engine 5.9 and Blender from a 360 degree photo and street pictures. For Windows and Android.
+**Methopath** (মেঠোপথ) is Bengali for an earthen village path. Walk through a real village, from the temples of Jirat to the lanes of Barail, rebuilt in Unreal Engine 5.9 and Blender. For Windows and Android.
 
 ![The red temple](Docs/Images/red_temple.jpg)
 
@@ -8,7 +8,7 @@ It is made for exploring: no score, no goals. There is a rifle that can be drawn
 
 ## Download
 
-Get the game from the [latest release](https://github.com/khanra17/my-village-in-unreal/releases/latest).
+Get the game from the [latest release](https://github.com/khanra17/methopath/releases/latest).
 
 - **Windows:** extract the zip and start `Windows/JiratTemple.exe`, or `Start in Barail home lanes.bat` for the lanes.
 - **Android:** install the `.apk` on a 64 bit phone with Android 8 or newer.
